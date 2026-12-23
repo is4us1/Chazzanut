@@ -3,7 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ישראל שוורץ | חזן</title>
+<title>ישראל שוורץ | חזן לשבתות וחגים — Israel Schwartz | Guest Cantor</title>
+<meta name="description" content="ישראל שוורץ, חזן ראשי בבית הכנסת הבינלאומי בית אל בתל אביב. חזנות לשבתות, חגים, ימים נוראים ואירועים. Israel Schwartz, Chief Cantor at Beit El, Tel Aviv — guest cantor for Shabbatot, festivals and the High Holidays.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ישראל שוורץ | חזן — Israel Schwartz | Cantor">
+<meta property="og:description" content="קול שמגיע מהנשמה. חזן ראשי בבית אל תל אביב, בוגר מכון תל אביב לחזנות בהדרכת נפתלי הרשטיק. Chief Cantor, Beit El Tel Aviv.">
+<meta property="og:image" content="https://i.ytimg.com/vi/B-IU5tpZzrI/hqdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Israel Schwartz","alternateName":"ישראל שוורץ","jobTitle":"Chief Cantor","worksFor":{"@type":"Organization","name":"Beit El International Synagogue, Tel Aviv"},"sameAs":["https://www.youtube.com/@cantor.israel.schwartz"]}</script>
+<style>
+.lang-toggle{position:fixed;top:16px;inset-inline-end:16px;z-index:50;background:rgba(10,8,6,.85);color:#e8c97a;border:1px solid #c9a84c;border-radius:999px;padding:8px 18px;font-family:inherit;font-size:15px;cursor:pointer}
+.lang-toggle:hover{background:#c9a84c;color:#0a0806}
+.inquiry{max-width:560px;margin:36px auto 0;text-align:start;display:grid;gap:12px}
+.inquiry label{color:#9a8a6a;font-size:15px;display:grid;gap:6px}
+.inquiry input,.inquiry select,.inquiry textarea{background:#110e09;border:1px solid #3a2f1c;color:#e8dcc8;border-radius:10px;padding:12px 14px;font-family:inherit;font-size:16px;width:100%}
+.inquiry button{background:#c9a84c;color:#0a0806;border:0;border-radius:999px;padding:14px;font-family:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.latest{max-width:760px;margin:0 auto;padding:70px 20px 10px;text-align:center}
+.latest iframe{width:100%;aspect-ratio:16/9;border:1px solid #3a2f1c;border-radius:14px}
+</style>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
@@ -719,6 +737,27 @@
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <footer>
   <p>© 2026 &nbsp;|&nbsp; ישראל שוורץ — חזן &nbsp;|&nbsp; כל הזכויות שמורות</p>
+
+<section class="latest" id="latest">
+  <h2 data-he="הקטע האחרון" data-en="Latest recording">הקטע האחרון</h2>
+  <p data-he="רצה במנוחתנו — משה גנשוף" data-en="Retzeh Bimnuchatenu — Moshe Ganchoff">רצה במנוחתנו — משה גנשוף</p>
+  <iframe src="https://www.youtube-nocookie.com/embed/B-IU5tpZzrI" title="Israel Schwartz — Retzeh Bimnuchatenu" loading="lazy" allowfullscreen></iframe>
+</section>
+
+<form class="inquiry" id="inquiryForm">
+  <label><span data-he="שם / קהילה" data-en="Name / community">שם / קהילה</span><input name="name" required></label>
+  <label><span data-he="סוג האירוע" data-en="Type of event">סוג האירוע</span>
+    <select name="type">
+      <option data-he="שבת" data-en="Shabbat">שבת</option>
+      <option data-he="חג / ימים נוראים" data-en="Festival / High Holidays">חג / ימים נוראים</option>
+      <option data-he="בר מצווה / שמחה" data-en="Bar mitzvah / celebration">בר מצווה / שמחה</option>
+      <option data-he="אחר" data-en="Other">אחר</option>
+    </select></label>
+  <label><span data-he="תאריך מבוקש" data-en="Requested date">תאריך מבוקש</span><input name="date" type="date"></label>
+  <label><span data-he="מקום" data-en="Place">מקום</span><input name="place"></label>
+  <label><span data-he="הודעה" data-en="Message">הודעה</span><textarea name="msg" rows="3"></textarea></label>
+  <button type="submit" data-he="שליחת פנייה בוואטסאפ" data-en="Send inquiry on WhatsApp">שליחת פנייה בוואטסאפ</button>
+</form>
 </footer>
 
 <script>
@@ -732,6 +771,44 @@
   }, { threshold: 0.12 });
 
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+<button class="lang-toggle" id="langToggle" type="button">English</button>
+<script>
+(function(){
+  var lang='he';
+  var dict={
+    'קול שמגיע מהנשמה — תפילות, חזנות ומנגינות':'A voice from the soul — prayer, chazzanut and melody',
+    'המחברות בין עבר, הווה ועתיד':'connecting past, present and future',
+    'אודות':'About','קול של נשמה':'A voice of soul','גלריה':'Gallery','קטעים נבחרים':'Selected recordings',
+    'לחצו לצפייה וחוויה':'Tap to watch and listen','יצירת קשר':'Contact','צרו קשר':'Get in touch',
+    'לאירועים, שמחות וכל שאלה — אשמח לשמוע':'For events, celebrations and any question — I would be glad to hear from you',
+    'טלפון':'Phone','מייל':'Email','שלח הודעה':'Send a message'
+  };
+  function apply(){
+    document.documentElement.lang = lang==='he'?'he':'en';
+    document.documentElement.dir = lang==='he'?'rtl':'ltr';
+    document.getElementById('langToggle').textContent = lang==='he'?'English':'עברית';
+    document.querySelectorAll('[data-he]').forEach(function(el){ el.textContent = lang==='he'?el.dataset.he:el.dataset.en; });
+    // swap known plain-text nodes
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+    var nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function(n){
+      var t=n.nodeValue.trim();
+      if(lang==='en' && dict[t]){ n._he=n.nodeValue; n.nodeValue=n.nodeValue.replace(t,dict[t]); }
+      else if(lang==='he' && n._he){ n.nodeValue=n._he; }
+    });
+  }
+  document.getElementById('langToggle').addEventListener('click',function(){ lang = lang==='he'?'en':'he'; apply(); });
+  document.getElementById('inquiryForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=new FormData(e.target);
+    var lines = lang==='he'
+      ? ['שלום ישראל, פנייה מהאתר:','שם/קהילה: '+f.get('name'),'סוג: '+f.get('type'),'תאריך: '+(f.get('date')||'-'),'מקום: '+(f.get('place')||'-'),(f.get('msg')||'')]
+      : ['Hello Israel, an inquiry from your website:','Name/community: '+f.get('name'),'Type: '+f.get('type'),'Date: '+(f.get('date')||'-'),'Place: '+(f.get('place')||'-'),(f.get('msg')||'')];
+    window.open('https://wa.me/972587855544?text='+encodeURIComponent(lines.filter(Boolean).join('\n')),'_blank');
+  });
+})();
 </script>
 </body>
 </html>
