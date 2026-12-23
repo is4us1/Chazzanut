@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>ישראל שוורץ | חזן לשבתות וחגים — Cantor Israel Schwartz</title>
 <meta name="description" content="ישראל שוורץ, חזן ראשי בבית הכנסת הבינלאומי בית אל בתל אביב. חזנות לשבתות, חגים, ימים נוראים ואירועים. Israel Schwartz, Chief Cantor at Beit El, Tel Aviv — guest cantor for Shabbatot, festivals and the High Holidays.">
 <meta property="og:type" content="website">
@@ -29,6 +31,7 @@
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Frank+Ruhl+Libre:wght@300;400;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -570,8 +573,26 @@
     }
   }
 </style>
+<style>
+  /* Accessibility hardening (2026-12-23 audit) */
+  :focus-visible{outline:3px solid var(--gold-light);outline-offset:3px}
+  .skip-link{position:fixed;top:-100px;inset-inline-start:16px;z-index:100;background:var(--gold);color:#0a0806;padding:10px 18px;font-weight:700;text-decoration:none;border-radius:0 0 10px 10px}
+  .skip-link:focus{top:0}
+  .legal{max-width:820px;margin:0 auto;padding:56px 24px;text-align:start;line-height:1.9;font-size:15px;color:var(--text)}
+  .legal h2{font-family:'Playfair Display',serif;color:var(--gold-pale);font-size:28px;margin:28px 0 10px;text-align:center}
+  .legal p{margin-bottom:12px}
+  .legal a{color:var(--gold-light)}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+    .reveal{opacity:1!important;transform:none!important}
+  }
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}.hero-crown,.hero-name,.hero-title,.hero-divider,.hero-tagline,.hero-cta{opacity:1!important}</style></noscript>
 </head>
 <body>
+<a class="skip-link" href="#main" data-he="דלגו לתוכן" data-en="Skip to content">דלגו לתוכן</a>
+<main id="main">
 
 <!-- ═══════════════ HERO ═══════════════ -->
 <section class="hero">
@@ -587,7 +608,7 @@
   </p>
 
   <div class="hero-cta">
-    <a href="https://youtu.be/B-IU5tpZzrI" target="_blank" class="btn-gold">
+    <a href="https://youtu.be/B-IU5tpZzrI" target="_blank" rel="noopener noreferrer" class="btn-gold">
       ▶ &nbsp;צפה בסרטון
     </a>
     <a href="#contact" class="btn-outline">
@@ -622,7 +643,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/B-IU5tpZzrI" title="רצה במנוחתנו" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/B-IU5tpZzrI" title="רצה במנוחתנו" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">משה גנשוף</p>
@@ -632,7 +653,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/gPcCHC4Okas" title="אלוקי נשמה" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/gPcCHC4Okas" title="אלוקי נשמה" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">טודרוס גרינברג</p>
@@ -642,7 +663,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/sEAXNJhgagg" title="משה ואהרון" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/sEAXNJhgagg" title="משה ואהרון" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">שלמה קרליבך</p>
@@ -652,7 +673,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/CNt-1RGy35I" title="מלוך" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/CNt-1RGy35I" title="מלוך" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">יוסלה רוזנבלט</p>
@@ -662,7 +683,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/N6CP-WaQo1w" title="אשא עיני" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/N6CP-WaQo1w" title="אשא עיני" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">מרדכי ירדני</p>
@@ -672,7 +693,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/YWOsRx-Fg4I" title="הבן יקיר לי אפרים" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/YWOsRx-Fg4I" title="הבן יקיר לי אפרים" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">שמואל מלבסקי</p>
@@ -682,7 +703,7 @@
 
     <div class="video-card reveal">
       <div class="video-thumb">
-        <iframe src="https://www.youtube.com/embed/N0PoTgsN9EQ" title="כאיל תערוג" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/N0PoTgsN9EQ" title="כאיל תערוג" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="video-info">
         <p class="video-tag">שמואל יפת</p>
@@ -700,27 +721,27 @@
   <h2 class="section-title reveal" data-he="עוד מהקול" data-en="More to hear">עוד מהקול</h2>
   <p class="section-sub reveal" data-he="רגעים נבחרים מהתפילה, מהקונצרט ומהחזרות" data-en="Selected moments from prayer, concert and rehearsal">רגעים נבחרים מהתפילה, מהקונצרט ומהחזרות</p>
   <div class="social-grid">
-    <a class="social-card reveal" href="https://www.instagram.com/reel/DUxfoL6DGW8/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://www.instagram.com/reel/DUxfoL6DGW8/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Instagram</p>
       <p class="social-title" data-he="רצה במנוחתנו — משה גנשוף" data-en="Retzeh Bimnuchatenu — Moshe Ganchoff">רצה במנוחתנו — משה גנשוף</p>
     </a>
-    <a class="social-card reveal" href="https://www.instagram.com/reel/DZcCkbFAeNc/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://www.instagram.com/reel/DZcCkbFAeNc/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Instagram</p>
       <p class="social-title" data-he="מלוך — יוסלה רוזנבלט" data-en="Meloch — Yossele Rosenblatt">מלוך — יוסלה רוזנבלט</p>
     </a>
-    <a class="social-card reveal" href="https://www.instagram.com/reel/DaAhD7XMJqJ/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://www.instagram.com/reel/DaAhD7XMJqJ/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Instagram</p>
       <p class="social-title" data-he="ברכת החודש — עוצמות של תפילה" data-en="Birkat HaChodesh — the power of prayer">ברכת החודש — עוצמות של תפילה</p>
     </a>
-    <a class="social-card reveal" href="https://facebook.com/reel/1576286350236897/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://facebook.com/reel/1576286350236897/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Facebook</p>
       <p class="social-title" data-he="ימים נוראים בבית אל — עם מקהלת יואל רובינשטיין" data-en="High Holy Days at Beit El — with Yoel Rubinstein's choir">ימים נוראים בבית אל — עם מקהלת יואל רובינשטיין</p>
     </a>
-    <a class="social-card reveal" href="https://facebook.com/reel/2131723414402265/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://facebook.com/reel/2131723414402265/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Facebook</p>
       <p class="social-title" data-he="על הבמה בפתח תקווה — שימי ולדומירסקי על הפסנתר" data-en="On stage in Petah Tikva — Shimi Waldomirsky at the piano">על הבמה בפתח תקווה — שימי ולדומירסקי על הפסנתר</p>
     </a>
-    <a class="social-card reveal" href="https://facebook.com/reel/1669677628275109/" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="https://facebook.com/reel/1669677628275109/" target="_blank" rel="noopener noreferrer">
       <p class="social-platform">Facebook</p>
       <p class="social-title" data-he="שבת חנוכה בבית אל — שיר ואור" data-en="Shabbat Chanukah at Beit El — Song &amp; Light">שבת חנוכה בבית אל — שיר ואור</p>
     </a>
@@ -728,7 +749,7 @@
 </section>
 
 <!-- ═══════════════ ORNAMENT ═══════════════ -->
-<div class="ornament">
+<div class="ornament" aria-hidden="true">
   <div class="ornament-line rev"></div>
   <span>✦</span>
 
@@ -739,7 +760,7 @@
 <!-- ═══════════════ YOUTUBE BANNER ═══════════════ -->
 <section class="yt-banner">
   <p class="yt-text reveal">"אֲשִׁירָה לַה' בְּחַיָּי, אֲזַמְּרָה לֵאלֹהַי בְּעוֹדִי." <span style="font-size:0.6em;opacity:0.7;">(תהילים ק"ד)</span></p>
-  <a href="https://www.youtube.com/@cantor.israel.schwartz" target="_blank" class="btn-gold reveal" style="font-size:15px;">
+  <a href="https://www.youtube.com/@cantor.israel.schwartz" target="_blank" rel="noopener noreferrer" class="btn-gold reveal" style="font-size:15px;">
     🎵 &nbsp;לערוץ היוטיוב המלא
   </a>
 </section>
@@ -753,19 +774,19 @@
   <div class="contact-grid">
 
     <a href="tel:0587855544" class="contact-card reveal">
-      <span class="contact-icon">📞</span>
+      <span class="contact-icon" aria-hidden="true">📞</span>
       <p class="contact-label">טלפון</p>
       <p class="contact-value" style="direction:ltr;">058-785-5544</p>
     </a>
 
     <a href="mailto:is4us1@gmail.com" class="contact-card reveal">
-      <span class="contact-icon">✉️</span>
+      <span class="contact-icon" aria-hidden="true">✉️</span>
       <p class="contact-label">מייל</p>
       <p class="contact-value">is4us1@gmail.com</p>
     </a>
 
-    <a href="https://wa.me/972587855544" target="_blank" class="contact-card reveal">
-      <span class="contact-icon">💬</span>
+    <a href="https://wa.me/972587855544" target="_blank" rel="noopener noreferrer" class="contact-card reveal">
+      <span class="contact-icon" aria-hidden="true">💬</span>
       <p class="contact-label">WhatsApp</p>
       <p class="contact-value">שלח הודעה</p>
     </a>
@@ -774,17 +795,15 @@
 </section>
 
 <!-- ═══════════════ FOOTER ═══════════════ -->
-<footer>
-  <p>© 2026 &nbsp;|&nbsp; ישראל שוורץ — חזן &nbsp;|&nbsp; כל הזכויות שמורות</p>
 
 <section class="latest" id="latest">
   <h2 data-he="הקטע האחרון" data-en="Latest recording">הקטע האחרון</h2>
   <p data-he="רצה במנוחתנו — משה גנשוף" data-en="Retzeh Bimnuchatenu — Moshe Ganchoff">רצה במנוחתנו — משה גנשוף</p>
-  <iframe src="https://www.youtube-nocookie.com/embed/B-IU5tpZzrI" title="Israel Schwartz — Retzeh Bimnuchatenu" loading="lazy" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/B-IU5tpZzrI" title="Israel Schwartz — Retzeh Bimnuchatenu" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </section>
 
 <form class="inquiry" id="inquiryForm">
-  <label><span data-he="שם / קהילה" data-en="Name / community">שם / קהילה</span><input name="name" required></label>
+  <label><span data-he="שם / קהילה" data-en="Name / community">שם / קהילה</span><input name="name" required autocomplete="name"></label>
   <label><span data-he="סוג האירוע" data-en="Type of event">סוג האירוע</span>
     <select name="type">
       <option data-he="שבת" data-en="Shabbat">שבת</option>
@@ -793,10 +812,23 @@
       <option data-he="אחר" data-en="Other">אחר</option>
     </select></label>
   <label><span data-he="תאריך מבוקש" data-en="Requested date">תאריך מבוקש</span><input name="date" type="date"></label>
-  <label><span data-he="מקום" data-en="Place">מקום</span><input name="place"></label>
+  <label><span data-he="מקום" data-en="Place">מקום</span><input name="place" autocomplete="off"></label>
   <label><span data-he="הודעה" data-en="Message">הודעה</span><textarea name="msg" rows="3"></textarea></label>
   <button type="submit" data-he="שליחת פנייה בוואטסאפ" data-en="Send inquiry on WhatsApp">שליחת פנייה בוואטסאפ</button>
 </form>
+</main>
+
+
+<!-- ═══════════════ PRIVACY & ACCESSIBILITY ═══════════════ -->
+<footer>
+  <div class="legal">
+    <h2 data-he="פרטיות" data-en="Privacy">פרטיות</h2>
+    <p data-he="האתר אינו אוסף מידע אישי, אינו משתמש בעוגיות מעקב, באנליטיקס או בפיקסלים. טופס הפנייה אינו שולח מידע לשרת ואינו שומר אותו — הוא רק פותח הודעת WhatsApp מוכנה במכשיר שלכם, ואתם בוחרים אם לשלוח אותה." data-en="This site does not collect personal information and uses no tracking cookies, analytics or pixels. The inquiry form sends nothing to a server and stores nothing — it only opens a prepared WhatsApp message on your device, and you choose whether to send it.">האתר אינו אוסף מידע אישי, אינו משתמש בעוגיות מעקב, באנליטיקס או בפיקסלים. טופס הפנייה אינו שולח מידע לשרת ואינו שומר אותו — הוא רק פותח הודעת WhatsApp מוכנה במכשיר שלכם, ואתם בוחרים אם לשלוח אותה.</p>
+    <p data-he="האתר מתארח ב-GitHub Pages וב-Vercel, שעשויים לרשום לוגים טכניים בסיסיים של הגישה לשרת. סרטוני YouTube מוטמעים במצב פרטיות מוגברת (youtube-nocookie), וקישורים חיצוניים (YouTube, Facebook, Instagram, WhatsApp) כפופים למדיניות הפרטיות של אותם שירותים." data-en="The site is hosted on GitHub Pages and Vercel, which may keep basic technical access logs. YouTube videos are embedded in enhanced-privacy mode (youtube-nocookie), and external links (YouTube, Facebook, Instagram, WhatsApp) are subject to those services' own privacy policies.">האתר מתארח ב-GitHub Pages וב-Vercel, שעשויים לרשום לוגים טכניים בסיסיים של הגישה לשרת. סרטוני YouTube מוטמעים במצב פרטיות מוגברת (youtube-nocookie), וקישורים חיצוניים (YouTube, Facebook, Instagram, WhatsApp) כפופים למדיניות הפרטיות של אותם שירותים.</p>
+    <h2 data-he="הצהרת נגישות" data-en="Accessibility statement">הצהרת נגישות</h2>
+    <p data-he="האתר נבנה במאמץ לעמוד בדרישות תקן ישראלי 5568 ו-WCAG 2.1 ברמה AA: מבנה כותרות מסודר, תוויות לטופס, ניגודיות צבעים תקינה, מיקוד מקלדת נראה, תמיכה בעברית ובאנגלית, ותוכן עיקרי הזמין גם בלי JavaScript. אם נתקלתם בבעיית נגישות, נשמח לתקן — כתבו ל-is4us1@gmail.com או ב-WhatsApp למספר 058-785-5544." data-en="This site aims to meet Israeli Standard 5568 and WCAG 2.1 AA: ordered heading structure, form labels, sufficient colour contrast, visible keyboard focus, Hebrew and English support, and main content available without JavaScript. If you encounter an accessibility problem, we will be glad to fix it — write to is4us1@gmail.com or WhatsApp 058-785-5544.">האתר נבנה במאמץ לעמוד בדרישות תקן ישראלי 5568 ו-WCAG 2.1 ברמה AA: מבנה כותרות מסודר, תוויות לטופס, ניגודיות צבעים תקינה, מיקוד מקלדת נראה, תמיכה בעברית ובאנגלית, ותוכן עיקרי הזמין גם בלי JavaScript. אם נתקלתם בבעיית נגישות, נשמח לתקן — כתבו ל-is4us1@gmail.com או ב-WhatsApp למספר 058-785-5544.</p>
+  </div>
+  <p>© 2026 &nbsp;|&nbsp; ישראל שוורץ — חזן &nbsp;|&nbsp; כל הזכויות שמורות</p>
 </footer>
 
 <script>
@@ -812,7 +844,7 @@
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 </script>
 
-<button class="lang-toggle" id="langToggle" type="button">English</button>
+<button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to English">English</button>
 <script>
 (function(){
   var lang='he';
@@ -827,7 +859,7 @@
   function apply(){
     document.documentElement.lang = lang==='he'?'he':'en';
     document.documentElement.dir = lang==='he'?'rtl':'ltr';
-    document.getElementById('langToggle').textContent = lang==='he'?'English':'עברית';
+    var lt=document.getElementById('langToggle'); lt.textContent = lang==='he'?'English':'עברית'; lt.setAttribute('aria-label', lang==='he'?'Switch to English':'מעבר לעברית');
     document.querySelectorAll('[data-he]').forEach(function(el){ el.textContent = lang==='he'?el.dataset.he:el.dataset.en; });
     // swap known plain-text nodes
     var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
@@ -845,7 +877,7 @@
     var lines = lang==='he'
       ? ['שלום ישראל, פנייה מהאתר:','שם/קהילה: '+f.get('name'),'סוג: '+f.get('type'),'תאריך: '+(f.get('date')||'-'),'מקום: '+(f.get('place')||'-'),(f.get('msg')||'')]
       : ['Hello Israel, an inquiry from your website:','Name/community: '+f.get('name'),'Type: '+f.get('type'),'Date: '+(f.get('date')||'-'),'Place: '+(f.get('place')||'-'),(f.get('msg')||'')];
-    window.open('https://wa.me/972587855544?text='+encodeURIComponent(lines.filter(Boolean).join('\n')),'_blank');
+    window.open('https://wa.me/972587855544?text='+encodeURIComponent(lines.filter(Boolean).join('\n')),'_blank','noopener,noreferrer');
   });
 })();
 </script>
